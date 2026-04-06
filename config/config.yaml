@@ -2,7 +2,8 @@
 #                    TrendRadar 配置文件
 #                      Version: 2.2.0
 # ═══════════════════════════════════════════════════════════════
-
+AI_API_KEY="https://api.siliconflow.cn/v1/chat/completions"
+AI_PROVIDER="qwen3"
 
 # 可视化配置编辑器地址: https://sansan0.github.io/TrendRadar/
 
